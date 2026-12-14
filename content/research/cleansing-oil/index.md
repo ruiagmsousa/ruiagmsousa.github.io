@@ -43,7 +43,7 @@ Notes: Impulse response of atmospheric CO2e concentration, in ppm, to a 10\% inc
 
 ### Citation
 
- Sousa, Rui, Cleansing Oil (December 14, 2026). Available at SSRN: https://ssrn.com/abstract=6934098
+ Sousa, Rui, The Climate Anatomy of an Oil Shock (December 14, 2026). Available at SSRN: https://ssrn.com/abstract=6934098
  
 ##### Bibtex:
 ```BibTeX
