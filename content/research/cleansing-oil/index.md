@@ -1,14 +1,13 @@
 ---
-title: "Cleansing Oil" 
-date: 2026-06-13
-lastmod: 2026-09-17
-tags: ["Energy Transition","Oil Shocks","Anthropogenic Emissions"]
+title: "The Climate Anatomy of an Oil Shock" 
+date: 2026-12-14
+lastmod: 2026-12-14
+tags: ["Oil Shocks", "Energy Transition", "Anthropogenic Emissions"]
 author: ["Rui Sousa"]
 description: "Working Paper" 
-summary: "I study the dynamics of greenhouse gas emissions following disruptions in crude oil markets. 
-Following a 10% unexpected increase in crude oil prices, $CO_2$-equivalent atmospheric concentration declines by 3.24% relative to trend after two years. Solar energy does not take-up contrarily to common expectations." 
+summary: "I show that an oil supply shock that raises the real price of oil lowers CO$_2$-equivalent concentrations within three months. The fall peaks after about a year and a half but fades by the end of the third year, as emissions overshoot their pre-shock path before returning to it. A temporary shock thus leaves no lasting mark on the atmospheric stock of greenhouse gases." 
 cover:
-    image: "lps_ts_noaa_co2eq_2001_oil_news_shock.png"
+    image: "noaa_co2eq_v1_ppm.png"
     alt: "$CO_2$ Equivalent Concentration"
     relative: false
 editPost:
@@ -29,33 +28,30 @@ editPost:
 
 ### Abstract
 
-I study the dynamics of greenhouse gas emissions following disruptions in crude oil markets. Following a 10% unexpected increase in crude oil prices, CO2-equivalent atmospheric concentration declines by 0.10 ppm, equivalent to 3.24% of its average yearly increase for the 21st century. The decline is heterogeneous across greenhouse gases and reflects a reshuffling of fossil fuel use rather than a transition toward cleaner energy. Natural gas and petroleum products decline substantially, while lignite production increases temporarily and bioenergy generation rises. Consistent with tighter financial conditions and elevated uncertainty, solar generation also contracts following the shock. I find no evidence of accelerated adoption of alternative-fuel vehicles.Overall, the results show that an oil shock provides some of the incentives for decarbonization associated with a carbon tax, but also generates distortions that a carbon tax does not.
+I study how fluctuations in crude oil prices affect the stock of carbon in the atmosphere. Combining high-frequency oil supply news shocks with climate-energy monthly data, I show that an increase in the real price of oil lowers CO$_2$-equivalent concentrations within three months, with the fall peaking after a year and a half. Substitution across fuels limits the decline: as the consumption of oil and natural gas falls, power generators turn to coal and bioenergy, a shift concentrated in high-income economies. The effect is transitory: as prices revert, fossil fuel consumption overshoots and concentrations return to their counterfactual path within three years. The shock temporarily alters plans for electricity generating capacity, but leaves no lasting mark: planned renewable and nuclear capacity rise in the first year and revert to their counterfactual soon after. It does, however, shift the composition of the stock of passenger cars away from oil: purchases of petrol and diesel cars fall with a delay and are not made up within three years, while purchases of other cars are not reduced.
 
 ---
 
 ##### Figure 3, Panel (a): $CO_2$ Equivalent Concentration.
 
-![](lps_ts_noaa_co2eq_2001_oil_news_shock.png)
+![](noaa_co2eq_v1_ppm.png)
 
 
-Notes: Impulse response to the oil supply news shock of Känzig (2021), normalised to a 10% increase in oil prices on impact.
-h + 1 long-difference in atmospheric CO2e concentration (ppm). 
-Shaded bands correspond to 90% and 95% confidence intervals based on heteroskedasticity-robust bootstrapped standard errors. 
-COVID-19 (2020) is excluded from the sample. Shocks: January 2002 – December 2024; outcome data extends to December 2025.
+Notes: Impulse response of atmospheric CO2e concentration, in ppm, to a 10\% increase in oil prices. Shaded bands are 68% and 90% confidence intervals based on heteroskedasticity-robust (HC1) standard errors. The COVID-19 pandemic (2020) is controlled for with a dummy, its lags and its leads. Sample: July 1983–December 2025
 
 ---
 
 ### Citation
 
- Sousa, Rui, Cleansing Oil (June 13, 2026). Available at SSRN: https://ssrn.com/abstract=6934098
+ Sousa, Rui, Cleansing Oil (December 14, 2026). Available at SSRN: https://ssrn.com/abstract=6934098
  
 ##### Bibtex:
 ```BibTeX
-@misc{sousa_cleansing_2026,
+@misc{sousa_climate_2026,
   author       = {Sousa, Rui},
-  title        = {Cleansing Oil},
+  title        = {The Climate Anatomy of an Oil Shock},
   year         = {2026},
-  month        = {June},
+  month        = {December},
   note         = {SSRN Working Paper},
   url          = {https://ssrn.com/abstract=6934098}
 }

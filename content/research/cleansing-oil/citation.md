@@ -1,8 +1,8 @@
 ---
-title: "Citation - Cleansing Oil"
-description: '"Cleansing Oil", Sousa (2026)'
+title: "Citation - The Climate Anatomy of an Oil Shock"
+description: '"The Climate Anatomy of an Oil Shock", Sousa (2026)'
 ---
 
 ## Citation
 
-Sousa, Rui, Cleansing Oil (June 07, 2026).
+Sousa, Rui, The Climate Anatomy of an Oil Shock (December 14, 2026).

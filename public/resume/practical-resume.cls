@@ -68,7 +68,7 @@
 
   % LEFT column — Mailing Address
   \raggedright
-  #1\par
+    {\rmfamily\mdseries\addfontfeature{LetterSpace=0}\fontsize{15}{11}\selectfont #1\par}
 
   \columnbreak % Break to second column
 
@@ -87,15 +87,27 @@
 
 
 % Section Headings
+
+\DeclareTextFontCommand{\headingfont}{\sffamily\bfseries\addfontfeature{LetterSpace=5}\fontsize{8}{10}\selectfont} 
+\newenvironment*{sectionheadingtop}[1]{
+	\vspace{-0.5em}
+	\raggedright\hrulefill\par
+	\headingfont{\textbf{\MakeUppercase{#1}}}
+	\vspace{-1em}
+	\newline\par
+}
+
 \DeclareTextFontCommand{\headingfont}{\sffamily\bfseries\addfontfeature{LetterSpace=5}\fontsize{8}{10}\selectfont} 
 \newenvironment*{sectionheading}[1]{
-	\vspace{-0.5em}
+	\vspace{-0.8em}
 	\raggedright\hrulefill\par
 	\vspace{-0.25em}
 	\headingfont{\textbf{\MakeUppercase{#1}}}
-	\vspace{-0.75em}
+	\vspace{-0.8em}
 	\newline\par
 }
+
+
 
 % Company Name, Location, Dates
 \makeatletter
@@ -129,19 +141,19 @@
 \makeatletter
 \newenvironment{position}[3][]{%
     \def\@position@uselisting{#1}%
-    \vspace{0.25em}%
+    \vspace{0.4em}%
     {\@ifmtarg{#2}{\empty\vspace*{0em}}{\itshape #2}}%
     {\@ifmtarg{#3}{\empty}{#3}}%
     \ifthenelse{\equal{\@position@uselisting}{noitemize}}{}{%
         \begin{itemize}[leftmargin=2.5em, labelsep=0.3 em,itemsep=-0.2em,label=\raisebox{0.2em}{\tiny$\bullet$}]%
-        \vspace{-0.7em}%
+        \vspace{-0.5em}%
     }%
 }{%
     \ifthenelse{\equal{\@position@uselisting}{noitemize}}{\vspace{0.4em}
         }{%
         \end{itemize}%
     }%
-    \vspace*{-0.5em}%
+    \vspace*{0.4em}%
 }
 \makeatother
 
@@ -154,7 +166,7 @@
     \hspace{0.5em}\textbf{Abstract: }%
     \justifiedpar
 }{%
-    \par\vspace{0.5em}%
+    \vspace{0em}%
 }
 
 % Optional: Create shorthand commands for common label types
